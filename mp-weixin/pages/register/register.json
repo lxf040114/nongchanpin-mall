@@ -1,0 +1,9 @@
+{
+  "navigationBarBackgroundColor": "#23BAF7",
+  "navigationBarTextStyle": "white",
+  "navigationBarTitleText": "注册",
+  "usingComponents": {
+    "w-picker": "/components/w-picker/w-picker",
+    "multiple-select": "/components/momo-multipleSelect/momo-multipleSelect"
+  }
+}

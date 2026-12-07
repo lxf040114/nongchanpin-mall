@@ -1,0 +1,45 @@
+package com.entity.vo;
+
+import com.entity.ChanpinfenleiEntity;
+
+import com.baomidou.mybatisplus.annotations.TableName;
+import java.util.Date;
+import org.springframework.format.annotation.DateTimeFormat;
+
+import com.fasterxml.jackson.annotation.JsonFormat;
+import java.io.Serializable;
+ 
+
+/**
+ * 产品分类
+ * @author 
+ * @email 
+ * @date 2026-02-01 20:09:52
+ */
+public class ChanpinfenleiVO  implements Serializable {
+	private static final long serialVersionUID = 1L;
+
+	 			
+	/**
+	 * 产品分类
+	 */
+	
+	private String chanpinfenlei;
+				
+	
+	/**
+	 * 设置：产品分类
+	 */
+	 
+	public void setChanpinfenlei(String chanpinfenlei) {
+		this.chanpinfenlei = chanpinfenlei;
+	}
+	
+	/**
+	 * 获取：产品分类
+	 */
+	public String getChanpinfenlei() {
+		return chanpinfenlei;
+	}
+			
+}

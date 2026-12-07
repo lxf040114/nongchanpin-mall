@@ -1,0 +1,8 @@
+{
+  "navigationBarBackgroundColor": "#23BAF7",
+  "navigationBarTextStyle": "white",
+  "navigationBarTitleText": "充值记录表",
+  "usingComponents": {
+    "mescroll-uni": "/components/mescroll-uni/mescroll-uni"
+  }
+}

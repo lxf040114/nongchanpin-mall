@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "物流信息",
+  "usingComponents": {
+    "xia-editor": "/components/xia-editor/xia-editor"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "navigationBarBackgroundColor": "#23BAF7",
+  "navigationBarTextStyle": "white",
+  "navigationBarTitleText": "我的",
+  "usingComponents": {
+    "uni-popup": "/components/uni-popup/uni-popup"
+  }
+}

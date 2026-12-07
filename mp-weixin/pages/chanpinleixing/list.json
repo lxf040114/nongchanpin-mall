@@ -1,0 +1,8 @@
+{
+  "navigationBarBackgroundColor": "#23BAF7",
+  "navigationBarTextStyle": "white",
+  "navigationBarTitleText": "产品类型",
+  "usingComponents": {
+    "mescroll-uni": "/components/mescroll-uni/mescroll-uni"
+  }
+}
